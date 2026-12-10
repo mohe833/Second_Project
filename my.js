@@ -3,28 +3,26 @@ let score = 0;
 let currentIndex = 0;
 let wrongAnswers = [];
 
-// Added a custom "question" key to each item
 const wortliste = [
-  { word: "der Gummihandschuh, Gummihandschuhe", image: "Images/gummi.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Sicherheitsschuh, Sicherheitsschuhe", image: "Images/sicherheitsschuhe.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Schutzhandschuh, Schutzhandschuhe", image: "Images/handschuhe.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "die Feinstaubfiltermaske, Feinstaubfiltermasken", image: "Images/maske.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Gehörschutz, Gehörschutze", image: "Images/gehörschutz.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Gehörschutzstöpsel, Gehörschutzstöpsel", image: "Images/töpsel.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "die Schutzbrille, Schutzbrillen", image: "Images/brille.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Schutzhelm, Schutzhelme", image: "Images/helm.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "die Warnweste, Warnwesten", image: "Images/weste.jpg", question: "Wie heisst diese Kleidung?" },
-  { word: "die Arbeitskleidung, Arbeitskleidungen", image: "Images/kleidung.jpg", question: "Wie heisst diese Kleidung?" },
-  { word: "die Ausrüstung, Ausrüstungen", image: "Images/ausrüstung.jpg", question: "Wie heisst dieser Begriff?" },
-  { word: "der Schutzanzug, Schutzanzüge", image: "Images/anzug.jpg", question: "Wie heisst diese Kleidung?" },
-  { word: "der Knieschoner, Knieschoner", image: "Images/schoner.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Auffanggurt, Auffanggurte", image: "Images/gurt.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Schweisshandschuh, Schweisshandschuhe", image: "Images/schweisshandschuhe.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "der Gesichtsschutz, Gesichtsschutze", image: "Images/gesichtshutz.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "die Mütze, Mützen", image: "Images/mütze.jpg", question: "Wie heisst diese Kopfbedeckung?" },
-  { word: "die Arbeitshose, Arbeitshosen", image: "Images/arbeitshose.jpg", question: "Wie heisst diese Kleidung?" },
-  { word: "der Schweisshelm, Schweisshelme", image: "Images/schweisshelm.jpg", question: "Wie heisst dieser Schutzgegenstand?" },
-  { word: "das Symbol persönliche Schutzausrüstung, Symbole persönliche Schutzausrüstung", image: "Images/persönliche symbole.jpg", question: "Was stellt dieses Symbol dar?" }
+  { word: "der Besen, Besen", image: "Images/besen.jpg", question: "Wie heisst dieser Gegenstand?" },
+  { word: "der Handwischer, Handwischer", image: "Images/handwischer.jpg", question: "Wie heisst dieser Gegenstand?" },
+  { word: "die Bodenmarkierung, Bodenmarkierungen", image: "Images/bodenmarkierung.jpg", question: "Wie heisst diese Markierung?" },
+  { word: "die Kabelrolle, Kabelrollen", image: "Images/kabelrolle.jpg", question: "Wie heisst dieser Gegenstand?" },
+  { word: "die Steckerleiste, Steckerleisten", image: "Images/steckerleiste.jpg", question: "Wie heisst dieser Gegenstand?" },
+  { word: "der Schraubstock, Schraubstöcke", image: "Images/schraubstock.jpg", question: "Wie heisst dieses Werkzeug?" },
+  { word: "der Hubwagen, Hubwagen", image: "Images/hubwagen.jpg", question: "Wie heisst dieses Gerät?" },
+  { word: "der Werkstattwagen, Werkstattwagen", image: "Images/werkstattwagen.jpg", question: "Wie heisst dieser Wagen?" },
+  { word: "der Werkstattboy, Werkstattboys", image: "Images/werkstattboy.jpg", question: "Wie heisst dieser Wagen?" },
+  { word: "die Werkbank, Werkbänke", image: "Images/werkbank.jpg", question: "Wie heisst dieser Arbeitsplatz?" },
+  { word: "die Mulde, Mulden", image: "Images/mulde.jpg", question: "Wie heisst dieser Behälter?" },
+  { word: "die Hebebühne, Hebebühnen", image: "Images/hebebühne.jpg", question: "Wie heisst dieses Gerät?" },
+  { word: "der Kran, Kräne", image: "Images/kran.jpg", question: "Wie heisst dieses Gerät?" },
+  { word: "der Personenlift, Personenlifte", image: "Images/personenlift.jpg", question: "Wie heisst dieses Gerät?" },
+  { word: "das Schwerlastregal, Schwerlastregale", image: "Images/schwerlastregal.jpg", question: "Wie heisst dieses Regal?" },
+  { word: "die Euro-Palette, Euro-Paletten", image: "Images/euro-palette.jpg", question: "Wie heisst diese Palette?" },
+  { word: "der Palettenrahmen, Palettenrahmen", image: "Images/palettenrahmen.jpg", question: "Wie heisst dieser Aufsatz?" },
+  { word: "der Garderobenkasten, Garderobenkästen", image: "Images/garderobenkasten.jpg", question: "Wie heisst dieser Schrank?" },
+  { word: "das Zeiterfassungssystem, Zeiterfassungssysteme", image: "Images/zeiterfassungssystem.jpg", question: "Wie heisst dieses System?" }
 ];
 
 wortliste.sort(() => Math.random() - 0.5);
