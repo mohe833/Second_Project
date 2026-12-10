@@ -22,7 +22,8 @@ const wortliste = [
   { word: "die Euro-Palette, Euro-Paletten", image: "Images/euro-palette.jpg", question: "Wie heisst diese Palette?" },
   { word: "der Palettenrahmen, Palettenrahmen", image: "Images/palettenrahmen.jpg", question: "Wie heisst dieser Aufsatz?" },
   { word: "der Garderobenkasten, Garderobenkästen", image: "Images/garderobenkasten.jpg", question: "Wie heisst dieser Schrank?" },
-  { word: "das Zeiterfassungssystem, Zeiterfassungssysteme", image: "Images/zeiterfassungssystem.jpg", question: "Wie heisst dieses System?" }
+  { word: "das Zeiterfassungssystem, Zeiterfassungssysteme", image: "Images/zeiterfassungssystem.jpg", question: "Wie heisst dieses System?",
+    word: "das Absperrband, Absperrbänder", image: "Images/absperrband.jpg", question: "Wie heisst dieses System?"}
 ];
 
 wortliste.sort(() => Math.random() - 0.5);
